@@ -11,11 +11,11 @@ player = {
     scrapsPerSecond : new Decimal("0"),
     factoryCost : new Decimal("10"),
     factoryBought : new Decimal("0"),
-    scrapBoostCost : new Decimal("100"),
+    scrapBoostCost : new Decimal("1"),
     scrapBoostBought : new Decimal("0"),
     uselessFBaseCost : new Decimal("10"),
     uselessSBBaseCost : new Decimal("100"),
-    scrapBoostMultiplier : new Decimal("3"),
+    scrapBoostMultiplier : new Decimal("1e308"),
     goldenScrap : new Decimal("0"),
     challenge : {
         completions : [null, 0, 0, 0, 0]
